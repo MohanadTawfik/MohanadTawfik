@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+  <img alt="Mohanad Tawfik" src="art/header-light.svg">
+</picture>
+
 <!--
   Mohanad Tawfik — GitHub Profile README
   Premium blue/cyan engineering identity
